@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Walter White",
+    "nickname": "Heisenberg",
+    "occupation": "Chemistry Teacher / Drug Kingpin",
+    "status": "Deceased"
+  },
+  {
+    "id": 2,
+    "name": "Jesse Pinkman",
+    "nickname": "Cap n' Cook",
+    "occupation": "Meth Manufacturer",
+    "status": "Alive"
+  },
+  {
+    "id": 3,
+    "name": "Skyler White",
+    "nickname": "",
+    "occupation": "Bookkeeper",
+    "status": "Alive"
+  },
+  {
+    "id": 4,
+    "name": "Saul Goodman",
+    "nickname": "Jimmy McGill",
+    "occupation": "Lawyer",
+    "status": "Alive"
+  },
+  {
+    "id": 5,
+    "name": "Gus Fring",
+    "nickname": "",
+    "occupation": "Restaurant Owner / Drug Distributor",
+    "status": "Deceased"
+  }
+] 
